@@ -18,13 +18,30 @@ Repositorio de las prácticas de la materia.
 | `data/winequality-red.csv` | Dataset *Wine Quality – Red Wine* (UCI). 1599 registros, 12 variables numéricas. Separador `;`. |
 | `distribucion.png` | Histograma de la primera columna numérica (`fixed acidity`), generado por el notebook. |
 
-### Semana 2 — Estadística descriptiva e inferencial con `scipy.stats`
+### Semana 2 — Estadística avanzada y probabilidad aplicada
+
+**Práctica en Python (entregable principal):**
 
 | Archivo | Qué es |
 |---|---|
-| `Semana02_scipy.ipynb` | Medidas de tendencia central y dispersión, distribuciones normal, binomial y Poisson, y comprobación empírica del teorema del límite central. 22 celdas de código ejecutadas, 13 gráficas. |
+| `semana02_estadistica.ipynb` | Entregable de la Semana 2. Media, mediana, moda y desviación estándar de `alcohol`; histograma con curva normal teórica superpuesta y verificación con Q-Q plot y Shapiro-Wilk; distribuciones binomial y Poisson con `scipy.stats`; teorema del límite central e intervalo de confianza; mini clasificador de spam con el teorema de Bayes. 10 celdas de código ejecutadas, 6 gráficas, con celdas Markdown interpretando cada resultado. |
 
-Incluye los cuatro retos de modificación (comparando `sigma=10` vs `20`, `mu=70` vs `78`, `p=0.25` vs `0.5`, `lambda=8` vs `15`, y un barrido de `n` de 10 a 200) y el reto integrador del Paso 6 resuelto en sus cuatro incisos.
+**Otros entregables de la semana:**
+
+| Archivo | Qué es |
+|---|---|
+| `semana02_foro.md` | Foro de mediación: análisis crítico del titular "el 90 % de los usuarios prefiere nuestra aplicación" (247 palabras) más dos réplicas a compañeros. |
+| `semana02_caso_practico.md` | Caso práctico de la prueba médica resuelto con Bayes: P(enfermo \| positivo) = 16.67 %, efecto de la prevalencia y relación con el diseño de detectores automáticos. |
+| `semana02_quiz.md` | Respuestas justificadas del quiz de autoevaluación. |
+
+**Material de clase:**
+
+| Archivo | Qué es |
+|---|---|
+| `Semana02_scipy.ipynb` | Cuaderno guiado de la sesión 1. Medidas de tendencia central y dispersión, distribuciones normal, binomial y Poisson, y comprobación empírica del teorema del límite central. 22 celdas de código ejecutadas, 13 gráficas. Incluye los cuatro retos de modificación (`sigma=10` vs `20`, `mu=70` vs `78`, `p=0.25` vs `0.5`, `lambda=8` vs `15`, y un barrido de `n` de 10 a 200) y el reto integrador del Paso 6. |
+| `actividad_bayes_probabilidad.ipynb` | Actividad guiada de la sesión 2: filtro de spam con Bayes y 6 problemas de probabilidad e inferencia sobre el dataset `tips`. 20 preguntas contestadas. |
+| `actividad_guiada_integradora.ipynb` | Actividad integradora sobre el repositorio público California Housing (Google): estadística descriptiva, intervalos de confianza y Bayes aplicados a una decisión de inversión. 18 preguntas contestadas. |
+| `data/california_housing_train.csv` | Dataset California Housing (censo EE.UU. 1990), copia local para poder ejecutar la actividad integradora sin conexión. |
 
 ### Archivos comunes
 
